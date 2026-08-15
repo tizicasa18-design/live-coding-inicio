@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../seleccion"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "live-coding-inicio"
+	}
+}
